@@ -1,0 +1,6 @@
+{
+  "name": "Campus EdTech Academy",
+  "description": "A 24/7 student EdTech platform for 100-level to 400-level entrepreneurship courses with video lessons, interactive quizzes, and collaborative peer discussion forums.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
